@@ -7,7 +7,7 @@ RUN <<-EOT sh
 
 	apt-get update
 	env DEBIAN_FRONTEND=noninteractive \
-		apt-get install -y --no-install-recommends python3-pip \
+		apt-get install -y --no-install-recommends python3-pip python3-psycopg2 \
 		-o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold"
 	apt-get clean && rm -rf /var/lib/apt/lists/* /var/lib/apt/lists/*
 
