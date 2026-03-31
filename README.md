@@ -26,6 +26,14 @@ To use *docker-kolibri*, follow these steps:
 2. Access the WebUI with your browser by going to <http://127.0.0.1:8080>.
 
 
+### Variables
+
+To see all the variables that can be passed to the container, run the following
+command:
+
+    docker run -it --rm docker.io/aguslr/kolibri:latest configure list-env
+
+
 Build locally
 -------------
 
