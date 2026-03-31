@@ -14,6 +14,8 @@ RUN <<-EOT sh
 	pip3 install --break-system-packages kolibri
 EOT
 
+ENV KOLIBRI_NO_FILE_BASED_LOGGING=true
 EXPOSE 8080/tcp
+
 ENTRYPOINT ["kolibri"]
 CMD ["start","--no-input","--foreground","--port","8080"]
