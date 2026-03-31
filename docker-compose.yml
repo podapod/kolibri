@@ -1,0 +1,10 @@
+services:
+  kolibri:
+    container_name: kolibri
+    build:
+      context: .
+    restart: unless-stopped
+    volumes:
+      - ./data:/root/.kolibri
+    ports:
+      - 8080:8080/tcp
