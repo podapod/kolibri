@@ -11,7 +11,7 @@ RUN <<-EOT sh
 		-o Dpkg::Options::="--force-confdef" -o Dpkg::Options::="--force-confold"
 	apt-get clean && rm -rf /var/lib/apt/lists/* /var/lib/apt/lists/*
 
-	pip3 install --break-system-packages kolibri
+	pip3 install --root-user-action ignore --break-system-packages kolibri
 EOT
 
 ENV KOLIBRI_NO_FILE_BASED_LOGGING=true
