@@ -1,5 +1,5 @@
-[aguslr/docker-kolibri][1]
-==========================
+[podapod/kolibri][1]
+====================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/kolibri)](https://hub.docker.com/r/aguslr/kolibri) [![image-size](https://img.shields.io/docker/image-size/aguslr/kolibri/latest)](https://hub.docker.com/r/aguslr/kolibri)
 
@@ -41,13 +41,13 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-kolibri.git
+       git clone https://github.com/podapod/kolibri.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-kolibri && docker-compose up --build -d
+       cd kolibri && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-kolibri
+[1]: https://github.com/podapod/kolibri
 [2]: https://kolibri.readthedocs.io/
